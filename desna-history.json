@@ -3242,7 +3242,7 @@
     },
     {
       "date": "2026-12-12",
-      "level": 339,
+      "level": 338,
       "temperature": null,
       "delta": -1
     }
@@ -4866,7 +4866,7 @@
     },
     {
       "date": "2026-12-12",
-      "level": 270,
+      "level": 282,
       "temperature": 0.1,
       "delta": 16
     }
@@ -6490,7 +6490,7 @@
     },
     {
       "date": "2026-12-12",
-      "level": 211,
+      "level": 218,
       "temperature": 0.4,
       "delta": 4
     }
@@ -9698,7 +9698,7 @@
     },
     {
       "date": "2026-12-12",
-      "level": 118,
+      "level": 114,
       "temperature": 0.2,
       "delta": 0
     }
