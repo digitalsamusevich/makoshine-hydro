@@ -1636,7 +1636,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 231,
+      "level": 241,
       "temperature": 0.1,
       "delta": 10
     }
@@ -3278,7 +3278,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 342,
+      "level": 344,
       "temperature": null,
       "delta": 2
     }
@@ -4920,7 +4920,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 300,
+      "level": 304,
       "temperature": 0.1,
       "delta": 1
     }
@@ -6562,7 +6562,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 203,
+      "level": 200,
       "temperature": 0.3,
       "delta": -7
     }
@@ -8184,7 +8184,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 124,
+      "level": 120,
       "temperature": 0.2,
       "delta": 2
     }
@@ -9806,7 +9806,7 @@
     },
     {
       "date": "2026-12-16",
-      "level": 130,
+      "level": 166,
       "temperature": 0.2,
       "delta": 18
     }
