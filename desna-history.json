@@ -1687,6 +1687,12 @@
       "level": 233,
       "temperature": 0.3,
       "delta": -8
+    },
+    {
+      "date": "2026-12-25",
+      "level": 235,
+      "temperature": 0.3,
+      "delta": 2
     }
   ],
   "80123": [
@@ -3377,6 +3383,12 @@
       "level": 330,
       "temperature": 0.2,
       "delta": -10
+    },
+    {
+      "date": "2026-12-25",
+      "level": 323,
+      "temperature": 0.2,
+      "delta": -7
     }
   ],
   "80127": [
@@ -5067,6 +5079,12 @@
       "level": 291,
       "temperature": 0.1,
       "delta": -13
+    },
+    {
+      "date": "2026-12-25",
+      "level": 287,
+      "temperature": 0.1,
+      "delta": -4
     }
   ],
   "80131": [
@@ -6757,6 +6775,12 @@
       "level": 206,
       "temperature": 0.6,
       "delta": 10
+    },
+    {
+      "date": "2026-12-25",
+      "level": 215,
+      "temperature": 0.7,
+      "delta": 9
     }
   ],
   "80133": [
@@ -8427,6 +8451,12 @@
       "level": 158,
       "temperature": 0.2,
       "delta": 6
+    },
+    {
+      "date": "2026-12-25",
+      "level": 166,
+      "temperature": 0.2,
+      "delta": 8
     }
   ],
   "80136": [
@@ -10097,6 +10127,12 @@
       "level": 98,
       "temperature": 0.8,
       "delta": 3
+    },
+    {
+      "date": "2026-12-25",
+      "level": 107,
+      "temperature": 0.6,
+      "delta": 9
     }
   ]
 }
